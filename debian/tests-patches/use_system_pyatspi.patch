@@ -4,7 +4,9 @@
 
 --- a/tests/pyatspi/runtests.sh
 +++ b/tests/pyatspi/runtests.sh
-@@ -1,4 +1,4 @@
+@@ -1,6 +1,6 @@
+ #!/bin/sh
+ 
 -export PYTHONPATH=$top_srcdir:$top_srcdir/tests/pyatspi
 +export PYTHONPATH=$top_srcdir/tests/pyatspi
  

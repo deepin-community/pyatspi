@@ -1,3 +1,115 @@
+pyatspi (2.58.1-1) unstable; urgency=medium
+
+  * New upstream release.
+    - patches/install-image: Upstreamed.
+    - patches/pasy: Upstreamed.
+    - patches/python3.13: Upstreamed.
+  * patches/at-spi2-core-2.59.1: Fix build against at-spi2-core 2.59.1.
+  * control: Bump build-dep accordingly.
+
+ -- Samuel Thibault <sthibault@debian.org>  Fri, 06 Feb 2026 20:14:01 +0100
+
+pyatspi (2.57.0-3) unstable; urgency=medium
+
+  * Re-upload without binaries.
+
+ -- Samuel Thibault <sthibault@debian.org>  Fri, 19 Dec 2025 16:03:37 +0100
+
+pyatspi (2.57.0-2) unstable; urgency=medium
+
+  * control: Build-depend on dbus-daemon rather than all dbus
+    (Closes: Bug#1122700)
+  * patches/pasy: Fix reporting exceptions.
+  * patches/python3.13: Avoid regression introduced in python 3.13.9, see
+    #1122875.
+  * patches/pythonver: Fix running the targetted python interpreter versions.
+  * tests/tests: Fix running the targetted python interpreter versions.
+
+ -- Samuel Thibault <sthibault@debian.org>  Wed, 17 Dec 2025 16:08:07 +0100
+
+pyatspi (2.57.0-1) unstable; urgency=medium
+
+  * New upstream release.
+    - control: Add meson and libdbus-1-dev build-dependencies.
+    - rules: Update enabling and running tests.
+    - tests/: Update running tests.
+    - patches/install-image: Install missing image.py.
+  * tests/tests: Always unpatch on exit.
+  * Remove empty debian/patches/series.
+  * Update standards version to 4.6.2, no changes needed.
+
+ -- Samuel Thibault <sthibault@debian.org>  Tue, 12 Aug 2025 00:07:52 +0200
+
+pyatspi (2.46.1-1) unstable; urgency=medium
+
+  * Team upload
+  * New upstream release
+  * Drop all patches: applied in new release
+  * debian/docs: README → README.md
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Tue, 02 Apr 2024 09:20:49 -0400
+
+pyatspi (2.46.0-3) unstable; urgency=medium
+
+  * clean: Drop generated files (Closes: Bug#1046432)
+  * control: Replace pkg-config deps with pkgconf.
+  * patches/implicit,implicit2,implicit3: Fix build with qa=+bug-implicit-func.
+    (Closes: Bug#1066262)
+
+ -- Samuel Thibault <sthibault@debian.org>  Wed, 13 Mar 2024 15:14:14 +0100
+
+pyatspi (2.46.0-2) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * tests/control: Depend on dbus-daemon instead of dbus.
+
+  [ Debian Janitor ]
+  * Bump debhelper from old 12 to 13.
+    + Drop check for DEB_BUILD_OPTIONS containing "nocheck", since debhelper now
+      does this.
+  * Set upstream metadata fields: Bug-Database, Bug-Submit, Contact,
+    Repository-Browse.
+  * Update standards version to 4.6.1, no changes needed.
+
+ -- Samuel Thibault <sthibault@debian.org>  Sun, 01 Jan 2023 22:38:03 +0100
+
+pyatspi (2.46.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * control: Make Multi-Arch: foreign.
+  * control, rules: Replace dh-python and --with python3 with
+   dh-sequence-python3.
+
+ -- Samuel Thibault <sthibault@debian.org>  Wed, 21 Sep 2022 20:05:45 +0200
+
+pyatspi (2.45.90-1) unstable; urgency=medium
+
+  * New upstream development release.
+
+ -- Samuel Thibault <sthibault@debian.org>  Mon, 08 Aug 2022 00:20:49 +0200
+
+pyatspi (2.45.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * control: Bump Standards-Version to 4.6.0 (no change)
+
+ -- Samuel Thibault <sthibault@debian.org>  Mon, 04 Jul 2022 01:58:56 +0200
+
+pyatspi (2.38.2-1) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * New upstream bugfix release.
+  * control: Set Rules-Requires-Root to no.
+  * tests/control: Add python3-all dep to test all python versions.
+
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster:
+    + Build-Depends: Drop versioned constraint on python-gi-dev and python3-gi.
+    + python3-pyatspi: Drop versioned constraint on libatk-adaptor and
+      python3-gi in Depends.
+
+ -- Samuel Thibault <sthibault@debian.org>  Thu, 09 Dec 2021 11:12:56 +0100
+
 pyatspi (2.38.1-1) unstable; urgency=medium
 
   [ Debian Janitor ]

@@ -1,5 +1,5 @@
 Tests: tests
 Depends: build-essential,
-         python3-pyatspi,
+         python3-all, python3-pyatspi,
          @builddeps@,
-         xauth, xvfb, dbus, at-spi2-core
+         xauth, xvfb, dbus-daemon, at-spi2-core
