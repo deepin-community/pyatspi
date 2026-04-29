@@ -1,3 +1,58 @@
+What's new in pyatspi 2.58.1:
+
+* Fix a traceback in the collection tests.
+
+* Make cache fns raise errors, not just silently fail
+
+* pasy: Fix reporting exceptions
+
+* Fix creating dom nodes.
+
+* Add a pyproject.toml file to allow building with pip.
+
+What's new in pyatspi 2.58.0:
+
+* Install image.py (fixes regression from 2.57.0).
+
+What's new in pyatspi 2.57.0:
+
+* Fix an incompatibility with the new libatspi Python overrides.
+
+* Port to Meson.
+
+    Add object:state-changed:<STATE> events to event tree.
+
+    Add "object:property-change:accessible-help-text" to event tree.
+
+    Add support for ATSPI_ROLE_SWITCH.
+
+What's new in pyatspi 2.46.1:
+
+* Fix some implicit function declarations and other compiler warnings
+  in the tests.
+
+* Remove some unused code.
+
+* Update the README to describe the module's current status.
+
+What's new in pyatspi 2.45.90:
+
+* Add object:announcement to the list of events.
+
+* Add support for ATSPI_ROLE_PUSH_BUTTON_MENU.
+
+What's new in pyatspi 2.45.1:
+
+    Add registerEventListenerWithApp
+
+What's new in pyatspi 2.38.2:
+
+* Fix a missing return value in the testsuite.
+
+* Make Selection#clearSelection work.
+
+* Fix attributeListToHash() in case there’s a colon in an attr value.
+
 What's new in pyatspi 2.38.1:
 
 * Add sanity checks to getPath and findAncestor so that we don't
