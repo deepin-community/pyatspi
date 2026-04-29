@@ -35,18 +35,6 @@ st = [pyatspi.STATE_MULTI_LINE,
       pyatspi.STATE_SUPPORTS_AUTOCOMPLETION,
       pyatspi.STATE_VERTICAL,]
 
-def _createNode(accessible, parentElement):
-        e = minidom.Element("accessible")
-
-        e.attributes["name"] = accessible.name
-        e.attributes["role"] = str(int(accessible.getRole()))
-        e.attributes["description"] = accessible.description
-
-        for i in range(0, accessible.childCount):
-                _createNode(accessible.getChildAtIndex(i), e)
-
-        parentElement.appendChild(e)
-
 class AccessibleTest(_PasyTest):
 
         __tests__ = ["setup",
@@ -90,7 +78,7 @@ class AccessibleTest(_PasyTest):
                         collection.MATCH_NONE,
                 [],     # role
                         collection.MATCH_NONE,
-                "",     # interfaces
+                [],     # interfaces
                         collection.MATCH_NONE,
                         False)
 
@@ -146,7 +134,7 @@ class AccessibleTest(_PasyTest):
                         collection.MATCH_ANY,
                 [],     # role
                         collection.MATCH_ANY,
-                "",     # interfaces
+                [],     # interfaces
                         collection.MATCH_NONE,
                         False)
 
@@ -169,7 +157,7 @@ class AccessibleTest(_PasyTest):
                         collection.MATCH_NONE,
                 [pyatspi.ROLE_RADIO_MENU_ITEM],
                         collection.MATCH_ANY,
-                "",     # interfaces
+                [],     # interfaces
                         collection.MATCH_NONE,
                         False)
 
@@ -188,7 +176,7 @@ class AccessibleTest(_PasyTest):
                         collection.MATCH_NONE,
                 [pyatspi.ROLE_ENTRY, pyatspi.ROLE_HTML_CONTAINER],
                         collection.MATCH_ANY,
-                "",     # interfaces
+                [],     # interfaces
                         collection.MATCH_NONE,
                         False)
 

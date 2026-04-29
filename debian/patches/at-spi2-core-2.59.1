@@ -1,0 +1,21 @@
+commit 94a949befdd143d367e676e6283754f7ba6e5625
+Author: Samuel Thibault <samuel.thibault@ens-lyon.org>
+Date:   Fri Feb 6 20:01:26 2026 +0100
+
+    Fix getting atspi_dbus_connection_setup_with_g_main
+    
+    This got moved in at-spi2-core 2.59.1
+
+diff --git a/tests/apps/test-application.c b/tests/apps/test-application.c
+index 0be6ca6..9739902 100644
+--- a/tests/apps/test-application.c
++++ b/tests/apps/test-application.c
+@@ -35,7 +35,7 @@
+ #include <gmodule.h>
+ #include <atk/atk.h>
+ #include <dbus/dbus.h>
+-#include <atspi/atspi-gmain.h>
++#include <atspi/atspi-misc.h>
+ #include <atk-bridge.h>
+ 
+ /* The test module, GModule containing interface for an atk-test */
